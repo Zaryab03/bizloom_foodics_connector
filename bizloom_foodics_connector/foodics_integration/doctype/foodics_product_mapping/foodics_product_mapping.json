@@ -1,0 +1,131 @@
+{
+ "doctype": "DocType",
+ "name": "Foodics Product Mapping",
+ "module": "Foodics Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "issingle": 0,
+ "track_changes": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "Foodics Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foodics Integration User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Foodics Integration Viewer",
+   "read": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "field:foodics_product_id",
+ "title_field": "foodics_product_name",
+ "search_fields": "foodics_product_name,foodics_sku,erpnext_item",
+ "icon": "fa fa-cutlery",
+ "fields": [
+  {
+   "fieldname": "foodics_product_id",
+   "label": "Foodics Product ID",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "foodics_product_name",
+   "label": "Foodics Product Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "foodics_sku",
+   "label": "Foodics SKU",
+   "fieldtype": "Data",
+   "search_index": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "erp_section",
+   "label": "ERPNext Links",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "erpnext_item",
+   "label": "ERPNext Item",
+   "fieldtype": "Link",
+   "options": "Item",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "item_group",
+   "label": "Item Group",
+   "fieldtype": "Link",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "erp_cb",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "recipe_bom",
+   "label": "Recipe BOM",
+   "fieldtype": "Link",
+   "options": "BOM"
+  }
+ ],
+ "field_order": [
+  "foodics_product_id",
+  "foodics_product_name",
+  "foodics_sku",
+  "enabled",
+  "erp_section",
+  "erpnext_item",
+  "item_group",
+  "erp_cb",
+  "uom",
+  "recipe_bom"
+ ],
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "creation": "2026-11-30 00:00:00.000000",
+ "links": []
+}

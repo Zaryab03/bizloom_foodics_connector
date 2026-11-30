@@ -1,0 +1,181 @@
+{
+ "doctype": "DocType",
+ "name": "Foodics Sales Summary",
+ "module": "Foodics Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "issingle": 0,
+ "track_changes": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "Foodics Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foodics Integration User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Foodics Integration Viewer",
+   "read": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "format:FSS-{YY}{MM}-{########}",
+ "search_fields": "foodics_transaction_id,foodics_order_id",
+ "icon": "fa fa-bar-chart",
+ "fields": [
+  {
+   "fieldname": "foodics_transaction_id",
+   "label": "Foodics Transaction ID",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "search_index": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "foodics_order_id",
+   "label": "Foodics Order ID",
+   "fieldtype": "Data",
+   "search_index": 1
+  },
+  {
+   "fieldname": "foodics_branch_id",
+   "label": "Foodics Branch ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "branch",
+   "label": "Branch",
+   "fieldtype": "Link",
+   "options": "Foodics Branch Mapping"
+  },
+  {
+   "fieldname": "cb1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "business_date",
+   "label": "Business Date",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "foodics_product",
+   "label": "Foodics Product",
+   "fieldtype": "Link",
+   "options": "Foodics Product Mapping",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "erpnext_item",
+   "label": "ERPNext Item",
+   "fieldtype": "Link",
+   "options": "Item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_method",
+   "label": "Payment Method",
+   "fieldtype": "Link",
+   "options": "Foodics Payment Mapping"
+  },
+  {
+   "fieldname": "integration_batch",
+   "label": "Integration Batch",
+   "fieldtype": "Link",
+   "options": "Foodics Sales Batch"
+  },
+  {
+   "fieldname": "amounts",
+   "label": "Amounts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "quantity",
+   "label": "Quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "gross_amount",
+   "label": "Gross Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "discount",
+   "label": "Discount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "cb2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "net_amount",
+   "label": "Net Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tax",
+   "label": "Tax",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "total_amount",
+   "label": "Total Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "foodics_transaction_id",
+  "foodics_order_id",
+  "foodics_branch_id",
+  "branch",
+  "cb1",
+  "business_date",
+  "foodics_product",
+  "erpnext_item",
+  "payment_method",
+  "integration_batch",
+  "amounts",
+  "quantity",
+  "gross_amount",
+  "discount",
+  "cb2",
+  "net_amount",
+  "tax",
+  "total_amount"
+ ],
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "creation": "2026-11-30 00:00:00.000000",
+ "links": []
+}

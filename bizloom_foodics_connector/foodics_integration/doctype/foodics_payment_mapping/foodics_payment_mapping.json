@@ -1,0 +1,119 @@
+{
+ "doctype": "DocType",
+ "name": "Foodics Payment Mapping",
+ "module": "Foodics Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "issingle": 0,
+ "track_changes": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "Foodics Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foodics Integration User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Foodics Integration Viewer",
+   "read": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "field:foodics_payment_method_id",
+ "title_field": "foodics_payment_method_name",
+ "search_fields": "foodics_payment_method_name,payment_type",
+ "icon": "fa fa-credit-card",
+ "fields": [
+  {
+   "fieldname": "foodics_payment_method_id",
+   "label": "Foodics Payment Method ID",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "foodics_payment_method_name",
+   "label": "Foodics Payment Method Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "payment_type",
+   "label": "Payment Type",
+   "fieldtype": "Select",
+   "options": "Cash\nCard\nOnline\nOther",
+   "reqd": 1,
+   "default": "Cash",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "erp_section",
+   "label": "ERPNext Accounts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "erpnext_account",
+   "label": "ERPNext Account",
+   "fieldtype": "Link",
+   "options": "Account",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "erp_cb",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clearing_account",
+   "label": "Clearing Account",
+   "fieldtype": "Link",
+   "options": "Account"
+  }
+ ],
+ "field_order": [
+  "foodics_payment_method_id",
+  "foodics_payment_method_name",
+  "payment_type",
+  "enabled",
+  "erp_section",
+  "erpnext_account",
+  "erp_cb",
+  "clearing_account"
+ ],
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "creation": "2026-11-30 00:00:00.000000",
+ "links": []
+}

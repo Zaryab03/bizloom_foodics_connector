@@ -1,0 +1,112 @@
+{
+ "doctype": "Workspace",
+ "name": "Foodics Integration",
+ "label": "Foodics Integration",
+ "title": "Foodics Integration",
+ "module": "Foodics Integration",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "cutlery",
+ "indicator_color": "orange",
+ "sequence_id": 99,
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Foodics Integration</b></span>\", \"col\": 12}}, {\"id\": \"nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Foodics Failed Syncs\", \"col\": 3}}, {\"id\": \"nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Foodics Enabled Branches\", \"col\": 3}}, {\"id\": \"nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Foodics Unmapped Products\", \"col\": 3}}, {\"id\": \"nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Foodics Imported Sales Batches\", \"col\": 3}}, {\"id\": \"sp1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"h2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Shortcuts</b></span>\", \"col\": 12}}, {\"id\": \"sc0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Foodics Settings\", \"col\": 3}}, {\"id\": \"sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Branch Mapping\", \"col\": 3}}, {\"id\": \"sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Product Mapping\", \"col\": 3}}, {\"id\": \"sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Payment Mapping\", \"col\": 3}}, {\"id\": \"sc4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tax Mapping\", \"col\": 3}}, {\"id\": \"sc5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Batches\", \"col\": 3}}, {\"id\": \"sc6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Summary\", \"col\": 3}}, {\"id\": \"sc7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inventory Sync\", \"col\": 3}}, {\"id\": \"sc8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sync Logs\", \"col\": 3}}]",
+ "charts": [],
+ "links": [],
+ "number_cards": [
+  {
+   "label": "Failed Syncs",
+   "number_card_name": "Foodics Failed Syncs"
+  },
+  {
+   "label": "Enabled Branches",
+   "number_card_name": "Foodics Enabled Branches"
+  },
+  {
+   "label": "Unmapped Products",
+   "number_card_name": "Foodics Unmapped Products"
+  },
+  {
+   "label": "Imported Sales Batches",
+   "number_card_name": "Foodics Imported Sales Batches"
+  }
+ ],
+ "shortcuts": [
+  {
+   "label": "Foodics Settings",
+   "link_to": "Foodics Settings",
+   "type": "DocType",
+   "color": "Grey"
+  },
+  {
+   "label": "Branch Mapping",
+   "link_to": "Foodics Branch Mapping",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Product Mapping",
+   "link_to": "Foodics Product Mapping",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Payment Mapping",
+   "link_to": "Foodics Payment Mapping",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Tax Mapping",
+   "link_to": "Foodics Tax Mapping",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Sales Batches",
+   "link_to": "Foodics Sales Batch",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Sales Summary",
+   "link_to": "Foodics Sales Summary",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Inventory Sync",
+   "link_to": "Foodics Inventory Sync",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Sync Logs",
+   "link_to": "Foodics Sync Log",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  }
+ ],
+ "roles": [
+  {
+   "role": "Foodics Integration Manager"
+  },
+  {
+   "role": "Foodics Integration User"
+  },
+  {
+   "role": "Foodics Integration Viewer"
+  }
+ ],
+ "creation": "2026-11-30 00:00:00.000000",
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator"
+}

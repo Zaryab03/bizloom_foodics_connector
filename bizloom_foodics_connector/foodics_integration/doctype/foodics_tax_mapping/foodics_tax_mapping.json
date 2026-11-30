@@ -1,0 +1,124 @@
+{
+ "doctype": "DocType",
+ "name": "Foodics Tax Mapping",
+ "module": "Foodics Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "issingle": 0,
+ "track_changes": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "Foodics Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "Foodics Integration User",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Foodics Integration Viewer",
+   "read": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "field:foodics_tax_id",
+ "title_field": "foodics_tax_name",
+ "search_fields": "foodics_tax_name",
+ "icon": "fa fa-percent",
+ "fields": [
+  {
+   "fieldname": "foodics_tax_id",
+   "label": "Foodics Tax ID",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "foodics_tax_name",
+   "label": "Foodics Tax Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "tax_rate",
+   "label": "Tax Rate",
+   "fieldtype": "Percent",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "erp_section",
+   "label": "ERPNext Links",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "erpnext_sales_tax_template",
+   "label": "ERPNext Sales Tax Template",
+   "fieldtype": "Link",
+   "options": "Sales Taxes and Charges Template"
+  },
+  {
+   "fieldname": "erpnext_purchase_tax_template",
+   "label": "ERPNext Purchase Tax Template",
+   "fieldtype": "Link",
+   "options": "Purchase Taxes and Charges Template"
+  },
+  {
+   "fieldname": "erp_cb",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vat_account",
+   "label": "VAT Account",
+   "fieldtype": "Link",
+   "options": "Account",
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "foodics_tax_id",
+  "foodics_tax_name",
+  "tax_rate",
+  "enabled",
+  "erp_section",
+  "erpnext_sales_tax_template",
+  "erpnext_purchase_tax_template",
+  "erp_cb",
+  "vat_account"
+ ],
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "creation": "2026-11-30 00:00:00.000000",
+ "links": []
+}
